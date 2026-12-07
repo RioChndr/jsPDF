@@ -1,7 +1,7 @@
 /** @license
  *
  * jsPDF - PDF Document creation from JavaScript
- * Version 4.2.1 Built on 2026-03-17T11:11:27.056Z
+ * Version 4.2.1-fix-cve Built on 2026-12-07T03:01:32.084Z
  *                      CommitID 00000000
  *
  * Copyright (c) 2010-2025 James Hall <james@parall.ax>, https://github.com/MrRio/jsPDF
@@ -6070,7 +6070,7 @@
    * @type {string}
    * @memberof jsPDF#
    */
-  jsPDF.version = "4.2.1";
+  jsPDF.version = "4.2.1-fix-cve";
 
   var jsPDFAPI = jsPDF.API;
   var scaleFactor = 1;
